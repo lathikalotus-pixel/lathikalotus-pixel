@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bike{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            left: 0px;
+            top: 0;
+        }
+        .bikeimg{
+            width: 100%;
+            height: 100%
+        }
+
+    </style>
+</head>
+<body>
+    <div class="bike" id="bike">
+        <img src="https://www.animatedimages.org/data/media/73/animated-motorbike-image-0071.gif">
+    </div>
+    <script>
+        let left = 0;
+let top1 = 0;
+
+document.addEventListener("keyup", (event) => {
+
+    console.log("keyup event triggered", event.key);
+
+    let fish = document.getElementById("Bike");
+
+    if(event.key === "ArrowRight"){
+        left += 20;
+    }
+    else if(event.key === "ArrowLeft"){
+        left -= 20;
+    }
+    else if(event.key === "ArrowUp"){
+        top1 -= 20;
+    }
+    else if(event.key === "ArrowDown"){
+        top1 += 20;
+    }
+
+    console.log("left", left);
+
+    bike.style.left = left + "px";
+    bike.style.top = top1 + "px";
+
+});
+
+
+
+  
+    </script>
+
+</body>
+</html>
