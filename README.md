@@ -3,7 +3,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
         <h1 align="center"> Lathika</h1>
 
 <h3 align="center">B.Sc Computer Science Student | Aspiring Frontend Developer</h3>
