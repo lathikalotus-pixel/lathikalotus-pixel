@@ -5,6 +5,10 @@
     <img src="https://komarev.com/ghpvc/?username=LATHIKA&label=Profile%20views&color=00FFFF&style=flat-square" alt="LATHIKA's profile views" />
   </a>
 </p>
+<p align="center" >
+  <img src="https://img.magnific.com/premium-photo/cartoon-woman-working-computer-with-computer-screen-computer-screen-with-view-city_551707-89733.jpg?semt=ais_hybrid&w=740&q=80" width="65%"/>
+</p>
+
 
 ## 👩‍💻 About Me
 
