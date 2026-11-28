@@ -38,9 +38,6 @@
   </a>
   <img src="https://streak-stats.demolab.com/?user=LATHIKA&theme=radical&hide_border=true&cache_seconds=86400" alt="LATHIKA's GitHub Streak" width="49%" />
 </p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=LATHIKA&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="LATHIKA's GitHub Trophies" />
-</p>
 
 
 ## 🛠️ Languages & Tools
