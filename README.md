@@ -1,4 +1,9 @@
-<h1 align="center">Hi 👋, I'm Lathika</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<h1 align="center"> Lathika</h1>
 
 <h3 align="center">B.Sc Computer Science Student | Aspiring Frontend Developer</h3>
 
@@ -7,7 +12,9 @@
 </p>
 
 ---
-
+<p align="center" >
+  <img src="https://img.magnific.com/premium-photo/cartoon-woman-working-computer-with-computer-screen-computer-screen-with-view-city_551707-89733.jpg?semt=ais_hybrid&w=740&q=80" width="65%"/>
+</p>
 ## 👩‍💻 About Me
 
 - 🎓 B.Sc Computer Science Student
@@ -27,42 +34,68 @@
 
 ## 🛠️ Languages & Tools
 
-### Frontend Development
+<h2 align="center">💻 Programming Languages</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,java" />
 </p>
 
-### Tools
+<h2 align="center">🎨 Frontend</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,github,git" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+</p>
+
+<h2 align="center">⚙️ Backend</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,flask" />
+</p>
+
+<h2 align="center">🗄️ Database</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+<h2 align="center">🛠️ Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,vscode" />
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=lathikalotus-pixel&show_icons=true&theme=tokyonight" />
 </p>
+
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=lathikalotus-pixel&theme=dark&background=000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&hide_border=true" />
 </p>
 
-## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight" />
+## 📫 Connect With Me
+
+
+<p align="left">
+  <a href="https://github.com/lathikalotus-pixel">
+    <img src="https://skillicons.dev/icons?i=github" width="45"/>
+  </a>
+
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+  </a>
+
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
+  </a>
 </p>
-
-## 🔗 Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn profile link here
-- Email: Add your email here
-
----
 
 <p align="center">
   ⭐ Thanks for visiting my profile! ⭐
 </p>
+
+</body>
+</html>
