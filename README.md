@@ -95,6 +95,9 @@
     <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
   </a>
 </p>
+<p align="center" >
+  <img src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg"/>
+</p>
 
 <p align="center">
   ⭐ Thanks for visiting my profile! ⭐
