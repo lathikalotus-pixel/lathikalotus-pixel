@@ -3,7 +3,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<h1 align="center"> Lathika</h1>
+    <meta name="viewport" content="width=
+        <h1 align="center"> Lathika</h1>
 
 <h3 align="center">B.Sc Computer Science Student | Aspiring Frontend Developer</h3>
 
